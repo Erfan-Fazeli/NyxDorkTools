@@ -2,7 +2,6 @@
 
 <img src="assets/banner.svg" alt="Nyx Dork Tool" width="100%" />
 
-### ⚡ Fast Multi-Engine Automated Dork Scanner in Go
 
 [![Go Version](https://img.shields.io/badge/Go-1.24%2B-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
 [![Version](https://img.shields.io/badge/Version-v0.0.6-FF6B00?style=for-the-badge)](https://github.com/Erfan-Fazeli/NyxDorkTools/releases)
