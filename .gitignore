@@ -1,0 +1,15 @@
+# Secrets & local environment
+.env
+
+# Generated scan artifacts & runtime outputs
+hits/
+dorks.txt
+
+# Compiled binaries (upload these to GitHub Releases instead)
+bin/
+*.exe
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db
